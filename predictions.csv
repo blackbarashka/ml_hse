@@ -1,0 +1,32 @@
+document_id;entity;gold_answer;logreg_pred;nb_pred;svm_pred;deepseek_pred
+ru-10;Альбионе;LOC;LOC;PER;LOC;LOC
+ru-1003;Борис Джонсон;PER;PER;PER;PER;PER
+ru-1001;Джонсон;PER;PER;PER;PER;PER
+ru-1011;Борис Джонсон;PER;PER;PER;PER;PER
+ru-1000;Тереза Мэй;PER;PER;PER;PER;PER
+ru-1002;Великобритании;LOC;LOC;LOC;LOC;LOC
+ru-10;Еврокомиссия;ORG;LOC;PER;LOC;ORG
+ru-1002;ЕС;ORG;ORG;ORG;ORG;ORG
+ru-1011;Евросоюза;ORG;ORG;ORG;ORG;ORG
+ru-1002;Тереза Мей;PER;PER;PER;PER;PER
+ru-1004;МИД;ORG;ORG;ORG;ORG;ORG
+ru-1017;КИЕВ;LOC;LOC;PER;LOC;LOC
+ru-1001;Великобритании;LOC;LOC;LOC;LOC;LOC
+ru-1004;Польши;LOC;LOC;PER;LOC;LOC
+ru-1003;Джонсона;PER;PER;PER;PER;PER
+ru-1001;Тереза Мэй;PER;PER;PER;PER;PER
+ru-10;брекзиту;EVT;LOC;PER;LOC;EVT
+ru-1003;Тереза Мэй;PER;PER;PER;PER;PER
+ru-10;Британии;LOC;LOC;LOC;LOC;LOC
+ru-1017;Дэвид Дэвис;PER;PER;PER;PER;PER
+ru-10;Европой;LOC;LOC;PER;LOC;LOC
+ru-1001;Associated Press;ORG;LOC;PER;LOC;ORG
+ru-1001;Борис Джонсон;PER;PER;PER;PER;PER
+ru-1002;Брекзит;EVT;LOC;PER;EVT;EVT
+ru-1006;Brexit;EVT;EVT;EVT;EVT;EVT
+ru-10;британскому парламентам;ORG;LOC;PER;LOC;ORG
+ru-1006;Захаровой;PER;LOC;PER;LOC;PER
+ru-1011;Тереза Мэй;PER;PER;PER;PER;PER
+ru-1000;Подробности.ua;PRO;LOC;PER;LOC;ORG
+ru-1011;Борисом Джонсоном;PER;PER;PER;PER;PER
+ru-1004;Консервативной партии;ORG;ORG;ORG;ORG;ORG

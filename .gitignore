@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pkl
+*.joblib
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Models
+models/
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Data (если данные большие, можно исключить)
+# data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
